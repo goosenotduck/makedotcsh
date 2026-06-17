@@ -6,8 +6,8 @@ settings:
 
 dependencies:
   '@axa-fr/react-oidc':
-    specifier: ^7.22.29
-    version: 7.22.32(react@18.3.1)
+    specifier: ^7.27.8
+    version: 7.27.8(react@18.3.1)
   csh-material-bootstrap:
     specifier: ^4.6.2
     version: 4.6.2
@@ -79,25 +79,25 @@ devDependencies:
 
 packages:
 
-  /@axa-fr/oidc-client-service-worker@7.22.32:
-    resolution: {integrity: sha512-MSD2QRngDRBrKeFggwOsKqQo5IQgOLMvQPCDNBWR/XCBfqJlyLjlfgZ9CXA1sWBBbps8FND1D41ztLjuP7btTA==}
+  /@axa-fr/oidc-client-service-worker@7.27.8:
+    resolution: {integrity: sha512-/tBU44Yp8XLeAlgoaFB4X4dcPKWt50woqV1p2WzgQWpv62YhlIbMQsjpiWS4o3X2oSr7mU8d9VQCYtyqNo6C1g==}
     dev: false
 
-  /@axa-fr/oidc-client@7.22.32:
-    resolution: {integrity: sha512-BMRMyMKVWoKalGQwxivt1VHXDlTo4rF3A/lgX9YnkjlpPktERFvqtV7Ozjlp6CM+a39cWjHCmnw7bVl6YokYRQ==}
+  /@axa-fr/oidc-client@7.27.8:
+    resolution: {integrity: sha512-ifBf1PZGT4fC9GlVxAhd2kMlsab/24lKbIHk+p2ulnAZMHbhNRgihQqr8dxOUG31ZWk5Nh6z+Tkc9Qh2ewjEbQ==}
     requiresBuild: true
     dependencies:
-      '@axa-fr/oidc-client-service-worker': 7.22.32
+      '@axa-fr/oidc-client-service-worker': 7.27.8
     dev: false
 
-  /@axa-fr/react-oidc@7.22.32(react@18.3.1):
-    resolution: {integrity: sha512-r5MhviWUSY3nch7nrQRkiwc2+ipfiAPQNIKae2BHC2eSBiu3QDeQL6BYlshWbdOF0Iggzg8Y4chj89k5UJoALg==}
+  /@axa-fr/react-oidc@7.27.8(react@18.3.1):
+    resolution: {integrity: sha512-Wl20PEaazQ/Jw2ksEJGEvHW5gchgT/AAZFw2FWRG2mh+ncB9xf7vk/gai7nY/oqR3Xy2XZv2V7tEJEEvijKkOA==}
     requiresBuild: true
     peerDependencies:
-      react: ^17.0.0 || ^18.0.0
+      react: ^17.0.0 || ^18.0.0 || ^19.0.0
     dependencies:
-      '@axa-fr/oidc-client': 7.22.32
-      '@axa-fr/oidc-client-service-worker': 7.22.32
+      '@axa-fr/oidc-client': 7.27.8
+      '@axa-fr/oidc-client-service-worker': 7.27.8
       react: 18.3.1
     dev: false
 
